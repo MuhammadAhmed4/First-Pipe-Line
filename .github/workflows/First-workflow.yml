@@ -1,0 +1,10 @@
+name: Ahmed
+
+on: workflow_dispatch
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Workflow
+        run: echo "Hello World"
